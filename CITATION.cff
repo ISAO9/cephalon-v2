@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "CEPHALON v2 — fault-tolerant multi-domain seismic event detection"
+authors:
+  - family-names: "Kurosawa"
+    given-names: "Isao"
+    affiliation: "IVXA, Japan"
+version: "1.0.0"
+date-released: "2026-06-28"
+license: MIT
+repository-code: "https://github.com/ISAO9/cephalon-v2"
+keywords:
+  - distributed acoustic sensing
+  - induced seismicity
+  - event detection
+  - robustness
+  - deep learning
+preferred-citation:
+  type: article
+  title: "Two kinds of robustness are not the same: disentangling fault tolerance and low-SNR robustness in multi-domain event detection on real data"
+  authors:
+    - family-names: "Kurosawa"
+      given-names: "Isao"
+      affiliation: "IVXA, Japan"
+  journal: "Computers & Geosciences"
+  year: 2026

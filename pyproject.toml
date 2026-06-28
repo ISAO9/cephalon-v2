@@ -1,0 +1,22 @@
+[project]
+name = "cephalon-v2"
+version = "1.0.0"
+description = "Fault-tolerant multi-domain seismic event detection: figure regeneration and manuscript-consistency verification (Computers & Geosciences)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Isao Kurosawa" }]
+keywords = ["distributed acoustic sensing", "induced seismicity",
+            "event detection", "robustness", "deep learning"]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+notebook = ["nbformat>=5.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

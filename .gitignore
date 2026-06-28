@@ -1,0 +1,18 @@
+# data (obtain from providers; see data/README.md)
+data/*.npz
+data/*.npy
+!data/README.md
+
+# generated figures
+figures/*.pdf
+figures/*.png
+!figures/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store

@@ -1,0 +1,7 @@
+# CEPHALON v2 — figure regeneration & verification
+# Tested with Python 3.12 (Google Colab, June 2026).
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+# Optional: only needed to rebuild the notebook from src/ (not for running it)
+nbformat>=5.9
